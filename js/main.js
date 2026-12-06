@@ -1,15 +1,3 @@
-// ===== Tombol mode gelap/terang =====
-
-// const themeToggle = document.getElementById("themeToggle");
-
-// if (themeToggle) {
-//     themeToggle.addEventListener("click", function () {
-//         document.body.classList.toggle("light-mode");
-//         const isLightMode = document.body.classList.contains("light-mode");
-//         themeToggle.textContent = isLightMode ? "Mode Gelap" : "Mode Terang";
-//     });
-// }
-
 const themeToggle = document.getElementById("themeToggle");
 
 if (themeToggle) {
@@ -45,29 +33,29 @@ const dataProyek = [
     {
         kategori: "HTML",
         judul: "Tabel Jadwal Belajar",
-        gambar: "img/jadwal-belajar.png",
+        gambar: "img/jadwal.png",
         alt: "Tangkapan layar tabel jadwal belajar",
         deskripsi: "Jadwal belajar mingguan dengan elemen tabel HTML."
     },
     {
         kategori: "CSS",
         judul: "Portofolio Responsif",
-        gambar: "img/portofolio-responsif.png",
+        gambar: "img/kontak.png",
         alt: "Tangkapan layar portofolio responsif",
         deskripsi: "Tampilan portofolio yang menyesuaikan layar ponsel, tablet, dan laptop."
     },
     {
         kategori: "JavaScript",
         judul: "Kalkulator Nilai Rapor",
-        gambar: "img/kalkulator-nilai.png",
+        gambar: "img/nilai_rapor.png",
         alt: "Tangkapan layar kalkulator nilai rapor",
         deskripsi: "Menghitung rata-rata dan predikat nilai menggunakan JavaScript."
     },
     {
         kategori: "JavaScript",
         judul: "Lima Soal Logika",
-        gambar: "img/soal-logika.png",
-        alt: "Tangkapan layar latihan soal logika JavaScript",
+        gambar: "img/soal_logika.png",
+        alt: "Tangkapan layar latihan soal logika JavaScrip",
         deskripsi: "Latihan lima fungsi logika menggunakan JavaScript."
     }
 ];
